@@ -1,0 +1,13 @@
+[package]
+name = "semverkit"
+version = "0.1.0"
+edition = "2024"
+description = "Zero-dependency SemVer 2.0.0 parser, precedence comparator, version bumper, and range resolver"
+license = "MIT"
+repository = "https://github.com/stefan-vatov/semverkit"
+homepage = "https://github.com/stefan-vatov/semverkit"
+readme = "README.md"
+keywords = ["semver", "version", "range", "parser", "cli"]
+categories = ["command-line-utilities", "development-tools", "parsing"]
+
+[dependencies]
